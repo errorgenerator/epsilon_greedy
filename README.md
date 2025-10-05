@@ -26,7 +26,7 @@ Run it:
 
 ```bash
 # From the project folder
-python main.py
+uv run main.py
 ```
 
 You should see logs about the training process and a final "learned actions" visualization, e.g. something like:
